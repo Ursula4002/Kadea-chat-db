@@ -18,7 +18,7 @@ La base de données repose sur 5 entités principales :
 5. **Message_Status** : Assure le suivi de l'état de lecture/livraison des messages pour chaque utilisateur.
 
 ## Lien Draw.io
-[Accéder au fichier Draw.io en lecture seule](https://app.diagrams.net/#G--VOTRE_LIEN_DRAW_IO--) *(Remplacez ce lien par le vôtre)*
+[Accéder au fichier Draw.io](https://drive.google.com/file/d/1roSl-AaGJY5LLZBC5O5vhD8HFL8RfPj4/view?usp=sharing)
 
 ## Structure du fichier Draw.io
 Le fichier de modélisation contient obligatoirement trois onglets :
